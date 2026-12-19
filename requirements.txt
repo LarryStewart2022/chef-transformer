@@ -1,5 +1,5 @@
 datasets==1.11.0
-transformers==4.9.2
+transformers==5.10.1
 torch
 Pillow
 requests
