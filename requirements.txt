@@ -1,4 +1,4 @@
-datasets==1.11.0
+datasets==5.0.1
 transformers==4.9.2
 torch
 Pillow
